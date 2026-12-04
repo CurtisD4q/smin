@@ -71,7 +71,7 @@ Rules only tighten, as in Peppermint: a pursuit can forbid, never allow what the
 
 ## How they are built
 
-1. `smin-pursuits` holds one folder per pursuit, `<slug>/<module>/`, created only when it has real content.
+1. `smin-pursuits` holds one folder per pursuit, `<slug>/<module>/`, created only when it has real content. [MATRIX.md](MATRIX.md) shows which of the 165 cells are filled.
 2. The first column filled whole is `lab`, wired into `labwatch` to prove it.
 3. Then the columns whose rules forbid things: `press`, `privacy`, `sec`. Then the rest.
 4. Anything two pursuits both need moves into the module itself (`PROMOTE.md` in `smin-pursuits`).
