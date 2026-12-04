@@ -1,52 +1,60 @@
 {
   "personas": [
     {
-      "id": "tinker",
-      "name": "Tinkerers and makers",
+      "id": "open",
+      "name": "Open",
       "record": "plain",
       "network": "allowed",
       "tier": "T0",
-      "focus": ["snapshots", "undo", "experiments"]
+      "plain": "Everyday tinkering and building: a readable record, the network as normal, guarding against your own mistakes.",
+      "was": [
+        "tinker",
+        "ship"
+      ]
     },
     {
-      "id": "lab",
-      "name": "Home labbers",
+      "id": "home",
+      "name": "At home",
       "record": "plain",
       "network": "lan+vpn",
       "tier": "T1",
-      "focus": ["services", "backups", "fleet"]
+      "plain": "Machines you run yourself: admin only over the LAN or a VPN, nothing listening unless you agree.",
+      "was": [
+        "lab"
+      ]
     },
     {
-      "id": "hack",
-      "name": "Hackers and security hobbyists",
+      "id": "careful",
+      "name": "Careful",
+      "record": "plain",
+      "network": "allowed",
+      "tier": "T2",
+      "plain": "Work others depend on: signed commits, pinned dependencies, secrets kept out of files and the command line.",
+      "was": [
+        "oss"
+      ]
+    },
+    {
+      "id": "guarded",
+      "name": "Guarded",
       "record": "encrypted",
       "network": "scoped",
       "tier": "T2",
-      "focus": ["scope", "recon", "notes"]
+      "plain": "Work that touches other people's systems: an encrypted record, and nothing sent outside a stated scope.",
+      "was": [
+        "hack"
+      ]
     },
     {
-      "id": "oss",
-      "name": "Open-source contributors",
-      "record": "plain",
-      "network": "allowed",
-      "tier": "T2",
-      "focus": ["fork", "branch", "signed-commits", "multi-repo"]
-    },
-    {
-      "id": "press",
-      "name": "Journalists and whistleblowers",
+      "id": "hidden",
+      "name": "Hidden",
       "record": "amnesic",
       "network": "tor-only",
       "tier": "T3",
-      "focus": ["source-protection", "metadata", "untrusted-documents"]
-    },
-    {
-      "id": "ship",
-      "name": "Indie builders",
-      "record": "plain",
-      "network": "allowed",
-      "tier": "T0",
-      "focus": ["scaffolding", "deploy", "dotfiles"]
+      "plain": "Work someone may try to watch or seize: nothing written to disk, network only over Tor.",
+      "was": [
+        "press"
+      ]
     }
   ]
 }

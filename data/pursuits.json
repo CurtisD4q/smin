@@ -1,0 +1,81 @@
+{
+  "pursuits": [
+    {
+      "number": 1,
+      "slug": "lab",
+      "name": "Self-hosting and home lab",
+      "persona": "home",
+      "plain": "Services, containers, VPNs, backups and a fleet of small machines you run for yourself and your household."
+    },
+    {
+      "number": 2,
+      "slug": "maker",
+      "name": "Makers, hardware and radio",
+      "persona": "open",
+      "plain": "Raspberry Pis, microcontrollers, 3D printers, serial consoles, SDR and amateur radio."
+    },
+    {
+      "number": 3,
+      "slug": "sec",
+      "name": "Security research and CTF",
+      "persona": "guarded",
+      "plain": "Bug bounties, capture-the-flag, reverse engineering and testing systems you are allowed to test."
+    },
+    {
+      "number": 4,
+      "slug": "oss",
+      "name": "Open source maintenance",
+      "persona": "careful",
+      "plain": "Reviewing and merging contributions, releasing, signing, and keeping dependencies safe."
+    },
+    {
+      "number": 5,
+      "slug": "press",
+      "name": "Journalism and source protection",
+      "persona": "hidden",
+      "plain": "Receiving and handling documents, protecting sources, stripping metadata and verifying material."
+    },
+    {
+      "number": 6,
+      "slug": "privacy",
+      "name": "Privacy and anonymity",
+      "persona": "hidden",
+      "plain": "Leaving data-hungry services, compartmentalising identities, and acting anonymously, whistleblowing included."
+    },
+    {
+      "number": 7,
+      "slug": "indie",
+      "name": "Indie building and solo products",
+      "persona": "open",
+      "plain": "Shipping and running a small product alone: a VPS, deploys, domains, payments and uptime."
+    },
+    {
+      "number": 8,
+      "slug": "desk",
+      "name": "Desktop and dotfiles",
+      "persona": "open",
+      "plain": "Your own workstation: shells, editors, window managers, themes and dotfiles across machines."
+    },
+    {
+      "number": 9,
+      "slug": "archive",
+      "name": "Personal archives and media",
+      "persona": "home",
+      "plain": "Photos, media libraries, backups and web archives, kept whole and readable for decades."
+    },
+    {
+      "number": 10,
+      "slug": "ai",
+      "name": "Local AI",
+      "persona": "home",
+      "plain": "Running models on your own hardware: GPUs, model files, local inference servers and their data."
+    },
+    {
+      "number": 11,
+      "slug": "gaming",
+      "name": "Gaming and emulation",
+      "persona": "open",
+      "plain": "Linux gaming, Proton and game prefixes, emulators, controllers, handhelds and save files."
+    }
+  ]
+}

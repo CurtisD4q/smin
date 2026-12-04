@@ -1,13 +1,14 @@
 # smin: Spearmint
 
-Spearmint is the Mint family for personal workflow: tinkerers, home labbers, hackers, open-source contributors, journalists and indie builders. It is Peppermint's sibling. Both build on the same shared libraries; they differ in who the software answers to.
+Spearmint is the Mint family for personal workflow: tinkerers, home labbers, makers, hackers, open-source maintainers, journalists, indie builders and gamers. It is Peppermint's sibling. Both build on the same shared libraries; they differ in who the software answers to.
 
 | | Peppermint (`pmin`) | Spearmint (`smin`) |
 |---|---|---|
 | Answers to | the organisation | you |
 | Record of changes | always kept, hash-chained, written before the change | yours to choose: none, encrypted, or amnesic (memory only) |
 | Rules | compiled in; frameworks only tighten them | data you can edit; speed bumps, with hard stops only for leaks and irreversible loss |
-| Second axis | 12 industries | 6 personas ([PERSONAS.md](PERSONAS.md)) |
+| Second axis | 12 industries | 11 pursuits ([PURSUITS.md](PURSUITS.md)) |
+| How careful | fixed by the organisation | 5 personas, an admin preset ([PERSONAS.md](PERSONAS.md)) |
 | Network | assumed | offline first; each program says what it reaches |
 | Map | [pmin](https://github.com/CurtisD4q/pmin) | this repository |
 
@@ -40,16 +41,14 @@ Before a program handles anything sensitive, read [THREAT-MODEL.md](THREAT-MODEL
 
 ## What is here
 
-- [PERSONAS.md](PERSONAS.md): the six personas, and `data/personas.json`, their defaults as data
+- [PURSUITS.md](PURSUITS.md): the eleven pursuits, how they were chosen, and `data/pursuits.json`
+- [PERSONAS.md](PERSONAS.md): the five personas (admin presets), and `data/personas.json`
 - [THREAT-MODEL.md](THREAT-MODEL.md): what Spearmint protects against, by tier, and what it does not
 - [CATALOGUE.md](CATALOGUE.md): Spearmint's repositories
 
 ## Status
 
-Nothing is built yet. The first projects planned:
-
-1. `smin-vault`: secrets and keys (age identities and SSH-key recipients, kept in the kernel keyring, per project).
-2. A home-lab health program: are my services up and my backups running, built on `min-loom`, `min-jobhealth` and `min-lookout`.
+Released: `smin-vault` (`vault`) and `smin-labwatch` (`labwatch`); see [CATALOGUE.md](CATALOGUE.md). Next: [`smin-pursuits`](https://github.com/CurtisD4q/smin-pursuits), the pursuit frameworks, starting with `lab`.
 
 ## Licence
 
