@@ -4,15 +4,15 @@ What a Spearmint program protects against depends on who might be against you. T
 
 ## T0: your own mistakes
 
-Tinkering and building (`tinker`, `ship`).
+Persona `open`: tinkering and building.
 
 - A change is shown before it is made, and can be undone where that is possible.
 - Files are written atomically, so a crash never leaves half a file.
-- Work in progress is kept as recovery copies, unless a persona or the person turns them off.
+- Work in progress is kept as recovery copies, unless the persona or the person turns them off.
 
 ## T1: exposure on a network
 
-Home labs (`lab`).
+Persona `home`: machines you run yourself.
 
 - No program listens on a port unless it says so and the person agrees.
 - Admin access goes over WireGuard or Tailscale, not the open internet.
@@ -20,7 +20,7 @@ Home labs (`lab`).
 
 ## T2: stolen credentials and supply chain
 
-Hacking and open-source work (`hack`, `oss`).
+Personas `careful` and `guarded`: open-source and security work.
 
 - Secrets are kept in the kernel keyring and locked memory, never on the command line or in the environment where that can be avoided.
 - Commits are signed, actions in CI are pinned to exact commits, and builds can be rebuilt and compared.
@@ -28,7 +28,7 @@ Hacking and open-source work (`hack`, `oss`).
 
 ## T3: a targeted adversary
 
-Journalism and whistleblowing (`press`), against someone who can watch the network or seize the device.
+Persona `hidden`: journalism and whistleblowing, against someone who can watch the network or seize the device.
 
 - The record is amnesic: nothing about the work is written to disk.
 - No network unless it goes over Tor.
