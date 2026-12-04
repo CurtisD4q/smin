@@ -42,6 +42,7 @@ Before a program handles anything sensitive, read [THREAT-MODEL.md](THREAT-MODEL
 ## What is here
 
 - [PURSUITS.md](PURSUITS.md): the eleven pursuits, how they were chosen, and `data/pursuits.json`
+- [MATRIX.md](MATRIX.md): the 15 functions by the 11 pursuits, which cells have content (`scripts/sync-matrix.py`)
 - [PERSONAS.md](PERSONAS.md): the five personas (admin presets), and `data/personas.json`
 - [THREAT-MODEL.md](THREAT-MODEL.md): what Spearmint protects against, by tier, and what it does not
 - [CATALOGUE.md](CATALOGUE.md): Spearmint's repositories
