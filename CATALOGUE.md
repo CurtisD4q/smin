@@ -5,12 +5,9 @@ Spearmint's own repositories. The shared `min-` libraries they build on are list
 | Repository | Persona | Tier | What it does | Status |
 |---|---|---|---|---|
 | [smin](https://github.com/CurtisD4q/smin) | all | — | This map: personas, threat model, catalogue | v0 |
+| [smin-vault](https://github.com/CurtisD4q/smin-vault) | all | T2 | `vault`: a project's secrets, encrypted with age to age and SSH keys, cached in the kernel keyring | v0 |
+| [smin-labwatch](https://github.com/CurtisD4q/smin-labwatch) | `lab` | T1 | `labwatch`: this machine, hosts, services, ports, web pages, and whether jobs and backups ran | v0 |
 
-Planned:
-
-| Repository | Persona | Tier | What it will do |
-|---|---|---|---|
-| `smin-vault` | all | T2 | Secrets and keys: age identities, SSH-key recipients, kept in the kernel keyring, per project |
-| home-lab health | `lab` | T1 | Are my services up and my backups running, built on `min-loom`, `min-jobhealth` and `min-lookout` |
+Planned: nothing yet.
 
 Add a row when a repository is created with `new-program.py --family smin`.
