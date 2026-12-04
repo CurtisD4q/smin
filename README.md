@@ -34,7 +34,7 @@ python3 pmin/scripts/new-program.py ../smin-vault --name vault --family smin
 cd ../smin-vault && GOPRIVATE='github.com/CurtisD4q/*' go mod tidy && make install
 ```
 
-That makes the repository and module `smin-vault`, with the command `vault`, its `pmin.json` (family `smin`), install and release workflows, the daily bump and the shared CI. A Spearmint program uses the `min-` libraries and Spearmint's own `smin-` ones, never Peppermint's.
+That makes the repository and module `smin-vault`, with the command `vault`, its `pmin.json` (family `smin`), the GNU GPL v3 licence, install and release workflows, the daily bump and the shared CI. A Spearmint program uses the `min-` libraries and Spearmint's own `smin-` ones, never Peppermint's.
 
 Before a program handles anything sensitive, read [THREAT-MODEL.md](THREAT-MODEL.md) and say in its README which tier it is built for.
 
@@ -53,4 +53,4 @@ Nothing is built yet. The first projects planned:
 
 ## Licence
 
-This map is GNU GPL v3 ([LICENSE](LICENSE)). The shared `min-` libraries are Apache 2.0, which GPL v3 projects can use. Each `smin-` project chooses its own licence.
+This map and every `smin-` project are GNU GPL v3 ([LICENSE](LICENSE)); `new-program.py --family smin` gives a new project the licence. The shared `min-` libraries are Apache 2.0, which GPL v3 projects can use, and they stay private.

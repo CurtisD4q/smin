@@ -40,4 +40,4 @@ Journalism and whistleblowing (`press`), against someone who can watch the netwo
 - **It is not an amnesic operating system.** For T3 work, run Spearmint inside Tails, or in a compartment like Qubes or the SecureDrop workstation. A program cannot hide what the system around it records.
 - **It does not cover a shell beside it.** Anything typed into another terminal is outside every guarantee here.
 - **Nothing is T3-ready until it has had an independent security review.** Until then, no Spearmint program should be presented as protecting sources.
-- **Private libraries cannot be audited by the people relying on them.** Spearmint's audience needs to read and rebuild what it runs, so the shared `min-` libraries should be public before any program claims T2 or T3.
+- **The shared `min-` libraries are private.** People using a Spearmint program cannot read or rebuild the libraries under it, so they have to trust the author for that part. A program's T2 or T3 claims rest on its author's own review, and its README says so.
