@@ -7,7 +7,7 @@ Spearmint's own repositories. The shared `min-` libraries they build on are list
 | [smin](https://github.com/CurtisD4q/smin) | all | — | This map: personas, threat model, catalogue | v0 |
 | [smin-vault](https://github.com/CurtisD4q/smin-vault) | all | T2 | `vault`: a project's secrets, encrypted with age to age and SSH keys, cached in the kernel keyring | v0 |
 | [smin-labwatch](https://github.com/CurtisD4q/smin-labwatch) | `lab` | T1 | `labwatch`: this machine, hosts, services, ports, web pages, and whether jobs and backups ran | v0 |
-| [smin-pursuits](https://github.com/CurtisD4q/smin-pursuits) | all | — | The pursuit frameworks: `lab` done (15 of 165 cells) | v0 |
+| [smin-pursuits](https://github.com/CurtisD4q/smin-pursuits) | all | — | The pursuit frameworks: `lab`, `sec`, `press` and `privacy` (41 of 165 cells) | v0 |
 
 Planned: nothing yet.
 

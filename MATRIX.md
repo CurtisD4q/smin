@@ -8,20 +8,20 @@ Pursuits: **lab** = 1. Self-hosting and home lab; **maker** = 2. Makers, hardwar
 
 | # | Module | lab | maker | sec | oss | press | privacy | indie | desk | archive | ai | gaming |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | min-atlas | ● |   |   |   |   |   |   |   |   |   |   |
-| 2 | min-lens | ● |   |   |   |   |   |   |   |   |   |   |
-| 3 | min-quill | ● |   |   |   |   |   |   |   |   |   |   |
-| 4 | min-conduit | ● |   |   |   |   |   |   |   |   |   |   |
-| 5 | min-loom | ● |   |   |   |   |   |   |   |   |   |   |
-| 6 | min-forge | ● |   |   |   |   |   |   |   |   |   |   |
-| 7 | min-pulse | ● |   |   |   |   |   |   |   |   |   |   |
+| 1 | min-atlas | ● |   | ● |   | ● | ● |   |   |   |   |   |
+| 2 | min-lens | ● |   | ● |   | ● | ● |   |   |   |   |   |
+| 3 | min-quill | ● |   | ● |   |   |   |   |   |   |   |   |
+| 4 | min-conduit | ● |   | ● |   |   |   |   |   |   |   |   |
+| 5 | min-loom | ● |   | ● |   |   |   |   |   |   |   |   |
+| 6 | min-forge | ● |   | ● |   |   |   |   |   |   |   |   |
+| 7 | min-pulse | ● |   | ● |   | ● | ● |   |   |   |   |   |
 | 8 | min-engine | ● |   |   |   |   |   |   |   |   |   |   |
-| 9 | min-depot | ● |   |   |   |   |   |   |   |   |   |   |
-| 10 | min-warden | ● |   |   |   |   |   |   |   |   |   |   |
-| 11 | min-lookout | ● |   |   |   |   |   |   |   |   |   |   |
-| 12 | min-bridge | ● |   |   |   |   |   |   |   |   |   |   |
-| 13 | min-courier | ● |   |   |   |   |   |   |   |   |   |   |
+| 9 | min-depot | ● |   |   |   | ● | ● |   |   |   |   |   |
+| 10 | min-warden | ● |   | ● |   |   |   |   |   |   |   |   |
+| 11 | min-lookout | ● |   | ● |   | ● | ● |   |   |   |   |   |
+| 12 | min-bridge | ● |   | ● |   |   |   |   |   |   |   |   |
+| 13 | min-courier | ● |   | ● |   | ● | ● |   |   |   |   |   |
 | 14 | min-ledger | ● |   |   |   |   |   |   |   |   |   |   |
-| 15 | min-hearth | ● |   |   |   |   |   |   |   |   |   |   |
+| 15 | min-hearth | ● |   | ● |   | ● | ● |   |   |   |   |   |
 
-Cells with content: 15 of 165.
+Cells with content: 41 of 165.
