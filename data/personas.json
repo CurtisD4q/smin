@@ -1,0 +1,52 @@
+{
+  "personas": [
+    {
+      "id": "tinker",
+      "name": "Tinkerers and makers",
+      "record": "plain",
+      "network": "allowed",
+      "tier": "T0",
+      "focus": ["snapshots", "undo", "experiments"]
+    },
+    {
+      "id": "lab",
+      "name": "Home labbers",
+      "record": "plain",
+      "network": "lan+vpn",
+      "tier": "T1",
+      "focus": ["services", "backups", "fleet"]
+    },
+    {
+      "id": "hack",
+      "name": "Hackers and security hobbyists",
+      "record": "encrypted",
+      "network": "scoped",
+      "tier": "T2",
+      "focus": ["scope", "recon", "notes"]
+    },
+    {
+      "id": "oss",
+      "name": "Open-source contributors",
+      "record": "plain",
+      "network": "allowed",
+      "tier": "T2",
+      "focus": ["fork", "branch", "signed-commits", "multi-repo"]
+    },
+    {
+      "id": "press",
+      "name": "Journalists and whistleblowers",
+      "record": "amnesic",
+      "network": "tor-only",
+      "tier": "T3",
+      "focus": ["source-protection", "metadata", "untrusted-documents"]
+    },
+    {
+      "id": "ship",
+      "name": "Indie builders",
+      "record": "plain",
+      "network": "allowed",
+      "tier": "T0",
+      "focus": ["scaffolding", "deploy", "dotfiles"]
+    }
+  ]
+}
