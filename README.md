@@ -49,7 +49,7 @@ Before a program handles anything sensitive, read [THREAT-MODEL.md](THREAT-MODEL
 
 ## Status
 
-Released: `smin-vault` (`vault`) and `smin-labwatch` (`labwatch`); see [CATALOGUE.md](CATALOGUE.md). Next: [`smin-pursuits`](https://github.com/CurtisD4q/smin-pursuits), the pursuit frameworks, starting with `lab`.
+Built: `vault`, `labwatch`, all eleven pursuit frameworks (81 of 165 cells in [MATRIX.md](MATRIX.md)) and `smin-hub`, the full-screen hub that brings them together. See [CATALOGUE.md](CATALOGUE.md).
 
 ## Licence
 
